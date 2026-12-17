@@ -14,8 +14,8 @@ const brand = Montserrat({
 })
 
 export const metadata = {
-  title: 'Bluff Fly a Fan · Sep 2026',
-  description: 'Drawing list and winner draw for the Fly a Fan sweepstakes.',
+  title: 'Bluffmas Bronco Giveaway Winner',
+  description: 'Drawing list and winner draw for the Bluffmas Bronco Giveaway.',
 }
 
 export default function RootLayout({ children }) {

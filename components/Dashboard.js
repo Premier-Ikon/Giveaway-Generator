@@ -103,7 +103,7 @@ export default function Dashboard() {
   return (
     <>
     <header className="brand">
-      <h1>Bluff Fly A Fan Winner</h1>
+      <h1>Bluffmas Bronco Giveaway Winner</h1>
     </header>
     <main>
       <div className="total">
